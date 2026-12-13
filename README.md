@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Frappe-ERPNext%20v14%20%7C%20v15%20%7C%20v16-0089FF?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Urdu%20%2B%20English-Support-success?style=for-the-badge"/>
 </p>
-
+<p align="center"><img src="https://komarev.com/ghpvc/?username=ggraza&label=Profile%20views&color=01411C&style=flat" /></p>
 ---
 
 ## 🇵🇰 What I do
