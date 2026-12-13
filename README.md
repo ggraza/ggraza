@@ -1,4 +1,4 @@
-<h1 align="center">Assalam-o-Alaikum 👋 — I'm Ghulam Raza (G2Virtu)</h1>
+<h1 align="center">Assalam-o-Alaikum 👋 — I'm GG Raza (G2Virtu ERP)</h1>
 <h3 align="center">ERPNext & Frappe developer from Lahore 🇵🇰 — business software that follows Pakistani tax and legal practice</h3>
 <p align="center"><b>پاکستانی کاروبار کے لیے، پاکستانی قوانین کے مطابق ERP</b></p>
 
@@ -7,8 +7,8 @@
   <img src="https://img.shields.io/badge/Based%20in-Lahore%2C%20Pakistan-01411C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Frappe-ERPNext%20v14%20%7C%20v15%20%7C%20v16-0089FF?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Urdu%20%2B%20English-Support-success?style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=ggraza&label=Profile%20views&color=01411C&style=flat" />
 </p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=ggraza&label=Profile%20views&color=01411C&style=flat" /></p>
 ---
 
 ## 🇵🇰 What I do
